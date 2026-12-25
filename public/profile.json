@@ -1231,22 +1231,6 @@
         "logoPath": "/javaland.png"
       },
       {
-        "date": "2026-11-18",
-        "name": "InnoIT Consulting",
-        "type": "meetup",
-        "description": "De vibe coding a harness engineering — Guest speaker on using specifications, automated tests and continuous validation to check AI-generated code in a Java project for a bank’s mainframe modernization.",
-        "links": [
-          {
-            "label": "Luma event",
-            "url": "https://luma.com/iaproduccion"
-          },
-          {
-            "label": "Watch on YouTube",
-            "url": "https://youtu.be/rajqppZmPuY"
-          }
-        ]
-      },
-      {
         "date": "2026-10-27",
         "name": "AI Campus Barcelona",
         "description": "Instructor, Superhero Battle Arena Hackathon with Spring AI",
@@ -2346,7 +2330,7 @@
         {
           "title": "Java Champions Are Able to Evangelize or Influence Other Developers",
           "paragraphs": [
-            "Anyul has shared Java, architecture and software-craftsmanship practices through public talks, workshops, panels, coding dojos and community events. His public trajectory currently records 23 speaking or teaching appearances from 2021 through 2026, in addition to the events he organizes for Barcelona JUG and Software Crafters Barcelona.",
+            "Anyul has shared Java, architecture and software-craftsmanship practices through public talks, workshops, panels, coding dojos and community events. His public trajectory currently records 22 speaking or teaching appearances from 2021 through 2026, in addition to the events he organizes for Barcelona JUG and Software Crafters Barcelona.",
             "Representative Java and JVM-related appearances include Devoxx Belgium 2026, JavaCro 2026, Software Crafters Barcelona 2026, JMad 2026, MWC Upskilling Week 2026, Talent Arena 2026 and 2025, Spring I/O 2024, and Barcelona JUG sessions on Java 25, architecture, testing and other community topics.",
             "Anyul has also been accepted to speak at JavaLand 2027, presenting \"Your Architecture Is Your Organization: Escaping Accidental Complexity.\"",
             "On 18 November 2026, Anyul was invited to speak at the InnoIT Consulting and MuleSoft Barcelona meetup “Automatización, Agentes y Producto: la IA pasa a producción”. His session, “De vibe coding a harness engineering”, shared practical lessons from a Java modernization project in a regulated banking environment, including spec-driven development, rigorous testing, evolving pipelines and continuous validation of AI-generated code.",
