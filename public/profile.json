@@ -348,6 +348,18 @@
             "url": "https://www.linkedin.com/posts/anyulled_mwc23-4yfn23-bigdata-activity-7036733803280629760-RmcJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAP5qtoBT335K0fgEascrWC7KGojmbeNic0"
           }
         ]
+      },
+      {
+        "date": "2027 edition",
+        "name": "Community Reviewer",
+        "organization": "Voxxed Days Amsterdam 2027",
+        "description": "Reviewed and rated conference proposals as part of the community review process, helping inform the programme committee’s selection.",
+        "links": [
+          {
+            "label": "Conference and community review",
+            "url": "https://amsterdam.voxxeddays.com/"
+          }
+        ]
       }
     ],
     "events": [
@@ -1219,6 +1231,22 @@
         "logoPath": "/javaland.png"
       },
       {
+        "date": "2026-11-18",
+        "name": "InnoIT Consulting",
+        "type": "meetup",
+        "description": "De vibe coding a harness engineering — Guest speaker on using specifications, automated tests and continuous validation to check AI-generated code in a Java project for a bank’s mainframe modernization.",
+        "links": [
+          {
+            "label": "Luma event",
+            "url": "https://luma.com/iaproduccion"
+          },
+          {
+            "label": "Watch on YouTube",
+            "url": "https://youtu.be/rajqppZmPuY"
+          }
+        ]
+      },
+      {
         "date": "2026-10-27",
         "name": "AI Campus Barcelona",
         "description": "Instructor, Superhero Battle Arena Hackathon with Spring AI",
@@ -1238,6 +1266,21 @@
           {
             "label": "Luma event",
             "url": "https://luma.com/7etvz4bf"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-18",
+        "name": "InnoIT meetup",
+        "description": "De vibe coding a harness engineering: applying AI-assisted development to a Java project in a regulated banking environment",
+        "links": [
+          {
+            "label": "Luma event",
+            "url": "https://luma.com/iaproduccion"
+          },
+          {
+            "label": "Talk recording",
+            "url": "https://youtu.be/rajqppZmPuY"
           }
         ]
       },
@@ -2042,7 +2085,7 @@
           "title": "Nominee Profile",
           "paragraphs": [
             "Anyul has been an active member of the Barcelona Java community since 2019. He began as a volunteer and later became a Barcelona JUG board member. His responsibilities have included event organization, finding venues, communication with speakers, brainstorming event formats, social media, partnerships, master-of-ceremony duties, recording sessions and publishing them on YouTube. His involvement has remained uninterrupted across changes of employer, from Roche to Ingram Micro and later GFT.",
-            "The community has more than 2,500 registered members, around 200 active members, and typical attendance of approximately 30 to 50 people per meetup. Anyul has organized or co-organized 41 Barcelona JUG activities during his time in the community, covering topics such as Java releases, Spring Boot, Quarkus, GraalVM, Testcontainers, OpenTelemetry, mutation testing, property-based testing, reactive Java, architecture and software craftsmanship.",
+            "The community has more than 2,500 registered members, around 200 active members, and typical attendance of approximately 30 to 50 people per meetup. Anyul has organized or co-organized 43 Barcelona JUG activities during his time in the community, covering topics such as Java releases, Spring Boot, Quarkus, GraalVM, Testcontainers, OpenTelemetry, mutation testing, property-based testing, reactive Java, architecture and software craftsmanship.",
             "Notable speakers brought to the community during this period include Victor Rentea, Alex Soto, Horacio Gonzalez, Christian Tzolov, Gregorz Piwowarek, Dmitry Chuyko, Philip Krenn, Edu Melendez, Joris Kuipers, Sergio del Amo, Andres Almiray, Max Rydahl Andersen, Ivan Badía and Jorge Hidalgo."
           ]
         },
@@ -2053,8 +2096,9 @@
               "title": "Barcelona JUG",
               "paragraphs": [
                 "Anyul has been an active member of the Barcelona Java community since 2019. He began as a volunteer and later became a Barcelona JUG board member. His responsibilities have included event organization, finding venues, communication with speakers, brainstorming event formats, social media, partnerships, master-of-ceremony duties, recording sessions and publishing them on YouTube. His involvement has remained uninterrupted across changes of employer, from Roche to Ingram Micro and later GFT.",
-                "The community has more than 2,500 registered members, around 200 active members, and typical attendance of approximately 30 to 50 people per meetup. Anyul has organized or co-organized all 41 Barcelona JUG activities recorded in his public profile, covering topics such as Java releases, Spring Boot, Quarkus, GraalVM, Testcontainers, OpenTelemetry, mutation testing, property-based testing, reactive Java, architecture and software craftsmanship.",
-                "Notable speakers brought to the community during this period include Victor Rentea, Alex Soto, Horacio Gonzalez, Christian Tzolov, Gregorz Piwowarek, Dmitry Chuyko, Philip Krenn, Edu Melendez, Joris Kuipers, Sergio del Amo, Andres Almiray, Max Rydahl Andersen, Ivan Badía and Jorge Hidalgo."
+                "The community has more than 2,500 registered members, around 200 active members, and typical attendance of approximately 30 to 50 people per meetup. Anyul has organized or co-organized all 43 Barcelona JUG activities recorded in his public profile, covering topics such as Java releases, Spring Boot, Quarkus, GraalVM, Testcontainers, OpenTelemetry, mutation testing, property-based testing, reactive Java, architecture and software craftsmanship.",
+                "Notable speakers brought to the community during this period include Victor Rentea, Alex Soto, Horacio Gonzalez, Christian Tzolov, Gregorz Piwowarek, Dmitry Chuyko, Philip Krenn, Edu Melendez, Joris Kuipers, Sergio del Amo, Andres Almiray, Max Rydahl Andersen, Ivan Badía and Jorge Hidalgo.",
+                "In November 2026, Anyul co-organized “AI Writes the Code. Who’s in Control?” with Barcelona JUG and Quality Clouds, bringing together Java developers to discuss governance of AI coding agents, pull request quality gates and testing practices. The event recorded 33 attendees on Luma."
               ],
               "links": [
                 {
@@ -2076,6 +2120,10 @@
                 {
                   "label": "Quarkus Tour meetup",
                   "url": "https://www.meetup.com/barcelonajug/"
+                },
+                {
+                  "label": "AI Writes the Code. Who’s in Control?",
+                  "url": "https://luma.com/0gi0jf6n"
                 }
               ]
             },
@@ -2118,6 +2166,18 @@
                 {
                   "label": "Architecture Kata",
                   "url": "https://softwarecrafters.barcelona/"
+                }
+              ]
+            },
+            {
+              "title": "Voxxed Days Amsterdam 2027",
+              "paragraphs": [
+                "Anyul served as a Community Reviewer for Voxxed Days Amsterdam 2027, reviewing and rating CFP submissions to help inform the programme committee’s selection and support the developer community beyond Barcelona."
+              ],
+              "links": [
+                {
+                  "label": "Conference and community review",
+                  "url": "https://amsterdam.voxxeddays.com/"
                 }
               ]
             }
@@ -2286,9 +2346,10 @@
         {
           "title": "Java Champions Are Able to Evangelize or Influence Other Developers",
           "paragraphs": [
-            "Anyul has shared Java, architecture and software-craftsmanship practices through public talks, workshops, panels, coding dojos and community events. His public trajectory currently records eighteen speaking or teaching appearances from 2021 through 2026, in addition to the events he organizes for Barcelona JUG and Software Crafters Barcelona.",
+            "Anyul has shared Java, architecture and software-craftsmanship practices through public talks, workshops, panels, coding dojos and community events. His public trajectory currently records 23 speaking or teaching appearances from 2021 through 2026, in addition to the events he organizes for Barcelona JUG and Software Crafters Barcelona.",
             "Representative Java and JVM-related appearances include Devoxx Belgium 2026, JavaCro 2026, Software Crafters Barcelona 2026, JMad 2026, MWC Upskilling Week 2026, Talent Arena 2026 and 2025, Spring I/O 2024, and Barcelona JUG sessions on Java 25, architecture, testing and other community topics.",
             "Anyul has also been accepted to speak at JavaLand 2027, presenting \"Your Architecture Is Your Organization: Escaping Accidental Complexity.\"",
+            "On 18 November 2026, Anyul was invited to speak at the InnoIT Consulting and MuleSoft Barcelona meetup “Automatización, Agentes y Producto: la IA pasa a producción”. His session, “De vibe coding a harness engineering”, shared practical lessons from a Java modernization project in a regulated banking environment, including spec-driven development, rigorous testing, evolving pipelines and continuous validation of AI-generated code.",
             "The lasting impact of this work is not limited to individual talks. Anyul has helped build a regular cadence for Barcelona JUG and brought new people into the community who now participate as active and enthusiastic members. The community continues independently of any one employer or event. That combination of sustained organization, technical teaching and practical knowledge sharing is the central thread of his contribution to the Java ecosystem."
           ],
           "links": [
@@ -2315,6 +2376,14 @@
             {
               "label": "MWC Upskilling Week",
               "url": "https://www.mwcbarcelona.com/"
+            },
+            {
+              "label": "InnoIT meetup — event details",
+              "url": "https://luma.com/iaproduccion"
+            },
+            {
+              "label": "InnoIT meetup — talk recording",
+              "url": "https://youtu.be/rajqppZmPuY"
             }
           ]
         }
