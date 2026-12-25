@@ -364,6 +364,18 @@
     ],
     "events": [
       {
+        "date": "2026-12-09",
+        "name": "Software Crafters Barcelona",
+        "type": "workshop",
+        "description": "Kata de Arquitectura @ Schwarz digits — Organizer and facilitator",
+        "links": [
+          {
+            "label": "Meetup event",
+            "url": "https://www.meetup.com/software-crafters-barcelona/events/317555189/"
+          }
+        ]
+      },
+      {
         "date": "2026-11-26",
         "name": "Barcelona JUG",
         "type": "meetup",
@@ -2136,7 +2148,7 @@
               "title": "Software Crafters Barcelona",
               "paragraphs": [
                 "Since 2021, Anyul has also contributed to Software Crafters Barcelona, first as a volunteer and later as a board member. He helps organize the annual conference, find sponsors, participate in the CFP committee, and design community activities. More importantly, he personally organizes and facilitates coding dojos using Java but not exclusively, centered on TDD, refactoring, functional programming and architectural design.",
-                "His public trajectory records 23 Software Crafters Barcelona activities, including diverse refactoring and TDD katas, Global Day of Code Retreat events, architecture katas and the annual Software Crafters conference. This work complements his Java community activity by creating a regular place where developers can practice techniques rather than only hear about them."
+                "Anyul organized 24 Software Crafters Barcelona events, including refactoring and TDD katas, Global Day of Code Retreat events and the annual Software Crafters conference. On 9 December 2026, he organized and facilitated the architecture kata at Schwarz digits."
               ],
               "links": [
                 {
